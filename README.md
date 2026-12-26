@@ -1,2 +1,2 @@
 # Prototype3
-Game Fast-FPS Roguelike in develloppement
+Game Fast-FPS Roguelike in development
